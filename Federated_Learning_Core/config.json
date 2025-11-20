@@ -1,0 +1,15 @@
+{
+  "num_rounds": 30,
+  "num_clients": 2,
+  "min_clients": 2,
+  "total_clients": 2,
+  "epochs": 1,
+  "dataset_name": "FashionMNIST",
+  "alpha_dirichlet": 1.2,
+  "batch_size": 64,
+  "learning_rate": 0.1,
+  "server_address": "localhost:8080",
+  "strategy": "waiting",
+  "data_dir": "clients",
+  "results_dir": "results"
+}

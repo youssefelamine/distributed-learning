@@ -1,0 +1,63 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Data and large outputs (do NOT commit large datasets or results)
+data/
+distributed_data/
+figures/
+results/
+
+# model weights and numpy arrays
+*.pt
+*.pth
+*.npz
+*.npy
+
+# Runtime files
+*.pid
+
+# Python environment files
+pip-wheel-metadata/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Ignore system files sometimes created by editors
+*.swp
+*~
+
+# Optional: keep requirements and small config files tracked but ignore local settings
+.env.local
+
+# End of .gitignore

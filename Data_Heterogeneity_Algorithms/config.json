@@ -1,0 +1,18 @@
+{
+  "num_rounds": 5,
+  "num_clients": 2,
+  "min_clients": 2,
+  "total_clients": 10,
+  "epochs": 3,
+  "dataset_name": "FashionMNIST",
+  "alpha_dirichlet": 0.1,
+  "batch_size": 64,
+  "learning_rate": 0.01,
+  "server_address": "localhost:8080",
+  "strategy": "scaffold",
+  "data_dir": "clients",
+  "results_dir": "results",
+  "max_grad_norm": 5.0
+    
+}
+
